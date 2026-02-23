@@ -1,0 +1,29 @@
+.header {
+  padding: var(--space-md) 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.header-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-size: var(--text-lg);
+  color: var(--primary);
+  text-decoration: none;
+}
+
+.theme-toggle {
+  background: none;
+  border: 1px solid var(--border);
+  border-radius: 30px;
+  padding: var(--space-sm) var(--space-md);
+  cursor: pointer;
+  color: var(--text-color);
+}
+
+.theme-toggle:hover {
+  background: var(--primary-light);
+}

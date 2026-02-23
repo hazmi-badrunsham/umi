@@ -1,0 +1,39 @@
+.story-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: var(--space-lg);
+  padding: var(--space-lg) 0;
+}
+
+.story-card {
+  background: var(--card-bg);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: var(--space-lg);
+  transition: transform 0.2s;
+}
+
+.story-card:hover {
+  transform: translateY(-4px);
+}
+
+.story-card h3 {
+  font-size: var(--text-lg);
+  margin-bottom: var(--space-sm);
+  color: var(--primary);
+}
+
+.story-card p {
+  color: var(--text-color);
+  opacity: 0.8;
+  line-height: 1.5;
+  margin-bottom: var(--space-md);
+  font-size: var(--text-sm);
+}
+
+.story-meta {
+  display: flex;
+  justify-content: space-between;
+  color: var(--primary);
+  font-size: var(--text-sm);
+}
